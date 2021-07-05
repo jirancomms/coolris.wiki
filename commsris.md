@@ -1,7 +1,11 @@
 # 컴즈(jirancomms) 전용 <img src="http://update.coolmessenger.com/_ImageServer/samgular/bi-jirancomms.png" alt="img">
 * * *
+
 - js파일을 포함시킨다.
 ```html
+<script type="text/javascript" src="//update.coolmessenger.com/_ImageServer/coolschool/commonTop/jquery.min.js"></script><!-- 1.12.4 -->
+// ie에서 나오지 않을 때 추가
+<script type="text/javascript" src="//resource.coolmessenger.com/coolschool/resources/js/polyfills.js"></script>
 // commsris 서비스
 <script type="text/javascript" src="//resource.coolmessenger.com/coolschool/resources/js/commsris-1.0.0.js"></script>
 ```
