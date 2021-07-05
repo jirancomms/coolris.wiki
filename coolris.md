@@ -4,7 +4,7 @@
 ## 주의사항
 - 스크립트의 순서
     1. jquery.js
-    2. coolris or commsris
+    2. coolris
 - 포로토콜에 맞게 스크립트를 삽입한다. (http -> http, https -> https)
 <br/>
 
