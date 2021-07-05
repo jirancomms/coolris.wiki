@@ -1,16 +1,4 @@
-# 쿨스쿨 연계 서비스(coolschool relationship service, coolris-service(2.0.0), commsris-service(1.0.0))
-<br/>
-
-## 브라우져 최소버전
-- IE 9
-- chrome
-- firefox
-<br/>
-  
-## 필요한 프레임워크
-- jquery 최소 v1.12.4
-<br/>
-  
+ 
 ## 주의사항
 - 스크립트의 순서
     1. jquery.js
