@@ -1,6 +1,13 @@
 # 컴즈(jirancomms) 전용 <img src="http://update.coolmessenger.com/_ImageServer/samgular/bi-jirancomms.png" alt="img">
 * * *
 
+## 사용하기
+- 스크립트의 순서
+    1. jquery.js
+    2. commsris
+- 포로토콜에 맞게 스크립트를 삽입한다. (http -> http, https -> https)
+<br/>
+
 - js파일을 포함시킨다.
 ```html
 <script type="text/javascript" src="//update.coolmessenger.com/_ImageServer/coolschool/commonTop/jquery.min.js"></script><!-- 1.12.4 -->
