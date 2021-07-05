@@ -1,7 +1,7 @@
 # 쿨스쿨(coolschool) 전용 <img src="http://update.coolmessenger.com/_ImageServer/coolschool/2020/05/renew/coolschool.png" alt="img">
 * * *
 
-## 주의사항
+## 사용하기
 - 스크립트의 순서
     1. jquery.js
     2. coolris
